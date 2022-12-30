@@ -21,11 +21,28 @@ The Waterfall model has traditionally been a popular one in software development
 
 ### Agile development
 
+#### Scrum method
+
+#### Kanban method
+Kanban is a popular method for managing tasks in Lean and Agile environments.
+It’s often used synonymously with Kanban boards. However, Kanban also involves a way of thinking about tasks and progress that enhances use of the board
+An important distinction is that Kanban is a just-in-time scheduling tool, not an inventory management tool. You can use a board to track production processes and know when inventory will need to be ordered.
+
+Principles of Kanban
+
+* Start with your existing workflow
+* Make small, incremental changes
+* Respect your current way of doing things
+* Encourage leadership in everyone
+
+Refer to page [`Lean Kanban practice`](https://github.com/esuxiao/mmeta/wiki/Lean-Kanban-practice)
+
 ### CI/CD
 
 ### DevOps
 
 ### MLOps
+
 
 
 ## Cloud computing 
