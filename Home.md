@@ -3,7 +3,7 @@
 
 ## Modern software development
 
-### Steps for software development
+### Software development lifecycle
 
 
 ### Waterfall
