@@ -1,0 +1,28 @@
+- **What is Kanban**
+    - Kanban is a popular method for managing tasks in Lean and Agile environments.
+    - It’s often used synonymously with Kanban boards. However, Kanban also involves a way of thinking about tasks and progress that enhances use of the board
+    - An important distinction is that **Kanban is a just-in-time scheduling tool, not an inventory management tool.** You can use a board to track production processes and know when inventory will need to be ordered
+
+- **Principles of Kanban**
+    - **Start with your existing workflow:** Map out your team’s current workflow and use that to create your Kanban board. This is important, because Kanban should reflect reality, not ‘how we want things to look’.
+    - **Make small, incremental changes:** There are two basic ways to change processes in a company: by overhauling everything at once and educating everyone in the new processes; or by making small changes regularly and letting everyone get used to the modified process. Kanban encourages the latter of the two.
+    - **Respect your current way of doing things:** This includes looking at current processes, roles, responsibilities, and titles… and not immediately modifying them. When we move to a new methodology, it’s often tempting to change everything that’s ever caused irritation. Kanban instead encourages us to assume that those things exist for a reason, and to change as required, slowly.
+    - **Encourage leadership in everyone:** Improvements in workflows really need to come from the team that’s performing those processes. Not management, not a single team leader. Everyone takes responsibility for identifying issues and coming with solutions to improve processes.
+
+- **Kanban practices and 6 sigma**
+    - **Visualize your workflow:** Create a visual representation of your typical work process.
+    - **Limit work in progress:** Limit the number of tasks that can be in a particular column at any one time. This helps to keep tasks flowing efficiently from one side to the other.
+    - **Manage the flow:** Once you start using Kanban, you’ll typically find that you discover bottlenecks where tasks heap up. This is where flow management comes into play. Instead of just increasing the WIP limit, solve the bottleneck. Figure out why tasks are being stranded at this point. Is it a section of work that only one team member knows how to complete? Does the stage actually represent two or three actual steps in a process? Has your team neglected the stage in the past? Talk about the problem as a team and trial solutions as a team too.
+    - **Define each stage explicitly:** Everyone in the team should know and understand what is required to move a task from one stage to the next. A good starting point is ‘definition of done’: what points must be ticked off before you can consider a task ‘done’? For example, in a software development environment, you might include:
+        - Code review completed and passed.
+        - Functional changes documented.
+        - Unit tests written.
+        - Automated tests modified.
+        - Build test passed.
+        - User testing passed.
+    - **Use feedback loops** Using feedback loops helps to keep information moving through a company. Kanban practices include a lot of feedback loops, like daily team stand-ups and delivery reviews. You might find that your team struggles with getting used to this constant feedback.
+        - As short feedback loop as possible
+        - feedback is the creator of knowledge
+        - delay causes extra work - vicious circle
+    - **Improve collaboratively and evolve experimentally:** While it might seem demoralizing at first, a big part of Kanban is finding ways to improve. Every team will have inefficiencies in their workflows. That’s OK; it’s only human. Some of these will be cultural. As a team, recognize areas that need improvement. Then figure out ways to get better.
+        - borrow idea from SCRUMB, we can setup meetings to discuss
