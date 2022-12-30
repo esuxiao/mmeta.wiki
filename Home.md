@@ -1,17 +1,9 @@
-# Welcome to the mmeta wiki!
-
-## Modern software development
-
-### Waterfall
+# Introduction to modern software development and cloud computing
 
 
-### Agile development
+## Special topics on modern software development
 
+## Good coding practice
 
-### CI/CD
+## Special topics on cloud computing 
 
-
-### DevOps
-
-
-### MLOps
