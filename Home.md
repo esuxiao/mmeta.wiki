@@ -1,9 +1,24 @@
 # Introduction to modern software development and cloud computing
 
 
-## Special topics on modern software development
+## Modern software development
 
-## Good coding practice
+### Steps for software development
 
-## Special topics on cloud computing 
 
+### Waterfall
+
+### Agile development
+
+### CI/CD
+
+### DevOps
+
+### MLOps
+
+
+## Cloud computing 
+
+### Docker
+
+### Map-reduce
