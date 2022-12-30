@@ -48,5 +48,8 @@ Refer to page [`Lean Kanban practice`](https://github.com/esuxiao/mmeta/wiki/Lea
 ## Cloud computing 
 
 ### Docker
-
+* Docker is a software platform that allows you to build, test, and deploy applications quickly. 
+* Docker packages software into standardized units called [containers](https://aws.amazon.com/containers/) that have everything the software needs to run including libraries, system tools, code, and runtime. 
+* Using Docker, you can quickly deploy and scale applications into any environment and know your code will run
+For elastic cloud computing, including EMR, container management systems such as Kubernetes can deploy the applications to many nodes using the docker image very quickly.
 ### Map-reduce
